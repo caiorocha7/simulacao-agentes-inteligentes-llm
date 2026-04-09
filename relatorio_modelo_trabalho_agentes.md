@@ -14,7 +14,7 @@
 |---|---|
 | Caio Vinicius Carvalho da Rocha | Arquitetura geral do projeto, implementação do ambiente (`environment.py`), integração com Ollama (`ollama_client.py`) e agente LLM (`llm_agent.py`) |
 | José Lucas de Vasconcelos Lucena | Implementação do agente clássico (`classical_agent.py`), definição da heurística de Manhattan, testes de validação das ações e verificação do comportamento do agente em cenários com obstáculos |
-| João Vitor da Resenha | Desenvolvimento dos módulos utilitários (`render.py` e `metrics.py`), design da renderização do grid no terminal, formatação do relatório de métricas finais e elaboração do README |
+| João Vitor Melo | Desenvolvimento dos módulos utilitários (`render.py` e `metrics.py`), design da renderização do grid no terminal, formatação do relatório de métricas finais e elaboração do README |
 | Gabriel Felipe Baia Gentil | Configuração do ambiente de execução (`config.py`, `.env`, `requirements.txt`), integração e testes do fluxo completo da simulação (`main.py`), validação da instalação do Ollama e documentação técnica do relatório |
 
 **Repositório Git:** https://github.com/caiorocha7/simulacao-agentes-inteligentes-llm.git

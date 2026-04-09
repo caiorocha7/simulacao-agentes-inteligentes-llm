@@ -3,6 +3,17 @@
 > **Trabalho de Pós-Graduação em Inteligência Artificial**  
 > Tema: Simulação e Agentes Inteligentes
 
+**Grupo:**
+
+| Integrante | Contribuição |
+|---|---|
+| Caio Vinicius Carvalho da Rocha | Arquitetura geral, `environment.py`, `ollama_client.py`, `llm_agent.py` |
+| José Lucas de Vasconcelos Lucena | `classical_agent.py`, heurística de Manhattan, testes de validação |
+| João Vitor Melo | `render.py`, `metrics.py`, renderização do terminal, README |
+| Gabriel Felipe Baia Gentil | `config.py`, `.env`, `main.py`, testes de integração, documentação |
+
+🔗 **Repositório:** [github.com/caiorocha7/simulacao-agentes-inteligentes-llm](https://github.com/caiorocha7/simulacao-agentes-inteligentes-llm.git)
+
 ---
 
 ## 📋 Visão Geral
