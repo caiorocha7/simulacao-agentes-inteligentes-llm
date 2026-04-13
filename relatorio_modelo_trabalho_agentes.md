@@ -1,8 +1,7 @@
 ﻿# Relatório Técnico — Trabalho Prático: Simulação e Agência Inteligente
 
-**Disciplina:** Inteligência Artificial
+**Disciplina:** Agentes Inteligentes
 **Curso:** Pós-Graduação em Inteligência Artificial
-**Data de entrega:** 09 de abril de 2026
 
 ---
 
